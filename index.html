@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NYC Charter Schools Map</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+<style>
+  :root {
+    --ink: #1f2933; --muted: #616e7c; --line: #e4e7eb; --bg: #f7f8fa; --card: #ffffff;
+    --accent: #1f4e79; --accent-soft: #e8f0f8;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--bg); font-size: 14px; }
+  header { padding: 18px 24px 10px; background: var(--card); border-bottom: 1px solid var(--line); }
+  h1 { margin: 0 0 4px; font-size: 22px; }
+  .sub { color: var(--muted); margin: 0; }
+  .kpis { display: flex; gap: 12px; flex-wrap: wrap; padding: 12px 24px; }
+  .kpi { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 10px 14px; min-width: 150px; }
+  .kpi .v { font-size: 22px; font-weight: 650; }
+  .kpi .l { color: var(--muted); font-size: 12px; }
+  .filters { display: flex; gap: 10px; flex-wrap: wrap; align-items: end; padding: 0 24px 12px; }
+  .filters label { display: flex; flex-direction: column; font-size: 12px; color: var(--muted); gap: 4px; }
+  .filters input, .filters select { font: inherit; padding: 6px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--card); color: var(--ink); min-width: 140px; }
+  .filters input[type=search] { min-width: 220px; }
+  .filters input[type=checkbox] { min-width: 0; width: auto; padding: 0; }
+  #f-network { max-width: 260px; }
+  .filters .years { display: flex; gap: 4px; align-items: center; }
+  .filters .years input { min-width: 0; width: 76px; }
+  .check { flex-direction: row !important; align-items: center; gap: 6px !important; color: var(--ink) !important; font-size: 13px !important; padding-bottom: 6px; }
+  button { font: inherit; padding: 7px 12px; border-radius: 6px; border: 1px solid var(--accent); background: var(--accent); color: #fff; cursor: pointer; }
+  button.secondary { background: var(--card); color: var(--accent); }
+  #map { height: 560px; margin: 0 24px; border: 1px solid var(--line); border-radius: 8px; }
+  .cluster { background: rgba(31, 78, 121, .85); color: #fff; border: 2px solid #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 600; font-size: 12px; box-shadow: 0 1px 4px rgba(0,0,0,.3); }
+  .legend { background: var(--card); padding: 8px 10px; border-radius: 6px; box-shadow: 0 1px 4px rgba(0,0,0,.2); font-size: 12px; line-height: 1.6; }
+  .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; vertical-align: middle; }
+  .tip h3 { margin: 0 0 4px; font-size: 14px; }
+  .tip .row { margin: 1px 0; }
+  .tip .k { color: var(--muted); }
+  .tip .note { margin-top: 4px; color: #8a4b08; font-size: 12px; max-width: 280px; white-space: normal; }
+  .badge { display: inline-block; font-size: 11px; padding: 1px 6px; border-radius: 10px; background: #fff3cd; color: #8a6d00; margin-left: 4px; }
+  .tablebar { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; padding: 16px 24px 8px; }
+  .tablebar .count { color: var(--muted); }
+  .tablewrap { margin: 0 24px 16px; max-height: 520px; overflow: auto; border: 1px solid var(--line); border-radius: 8px; background: var(--card); }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { padding: 7px 10px; border-bottom: 1px solid var(--line); text-align: left; white-space: nowrap; }
+  th { position: sticky; top: 0; background: #f0f2f5; cursor: pointer; user-select: none; font-weight: 600; }
+  th .arrow { color: var(--muted); font-size: 11px; }
+  td.num, th.num { text-align: right; }
+  tbody tr:hover { background: var(--accent-soft); cursor: pointer; }
+  footer { padding: 8px 24px 28px; color: var(--muted); font-size: 12px; line-height: 1.6; }
+  footer a { color: var(--accent); }
+  @media (max-width: 700px) { #map { height: 420px; margin: 0 10px; } .tablewrap, .kpis, .filters, .tablebar, header, footer { padding-left: 10px; padding-right: 10px; } .tablewrap { margin: 0 10px 16px; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>NYC Charter Schools</h1>
+  <p class="sub">Every charter school site in New York City, with its network, enrollment, grades and founding year. Built from public NYS data.</p>
+</header>
+
+<section class="kpis" aria-label="Summary for the current filters">
+  <div class="kpi"><div class="v" id="k-sites">–</div><div class="l">school sites shown</div></div>
+  <div class="kpi"><div class="v" id="k-charters">–</div><div class="l">charters</div></div>
+  <div class="kpi"><div class="v" id="k-students">–</div><div class="l">students (2025–26)</div></div>
+  <div class="kpi"><div class="v" id="k-networks">–</div><div class="l">networks</div></div>
+  <div class="kpi"><div class="v" id="k-indep">–</div><div class="l">independent sites</div></div>
+</section>
+
+<section class="filters" aria-label="Filters">
+  <label>Search<input type="search" id="f-search" placeholder="School, network or address"></label>
+  <label>Borough<select id="f-borough"><option value="">All boroughs</option></select></label>
+  <label>Network<select id="f-network"><option value="">All networks</option></select></label>
+  <label>Grade level<select id="f-level">
+    <option value="">All levels</option><option value="elem">Elementary (PK–5)</option>
+    <option value="middle">Middle (6–8)</option><option value="high">High (9–12)</option></select></label>
+  <label>Founded<span class="years"><input type="number" id="f-from" placeholder="from"> – <input type="number" id="f-to" placeholder="to"></span></label>
+  <label class="check"><input type="checkbox" id="f-new" checked> Include schools new in 2026</label>
+  <label class="check"><input type="checkbox" id="f-view"> Table: only what's in the map view</label>
+  <button class="secondary" id="reset">Reset</button>
+</section>
+
+<div id="map" role="region" aria-label="Map of charter school sites"></div>
+
+<div class="tablebar">
+  <span class="count" id="t-count"></span>
+  <button id="download">Download table as CSV</button>
+</div>
+<div class="tablewrap">
+  <table>
+    <thead><tr id="t-head"></tr></thead>
+    <tbody id="t-body"></tbody>
+  </table>
+</div>
+
+<footer>
+  <strong>About the data.</strong> Locations: NYS GIS charter school layer. Status, founding year and authorizer: NYSED list of charters issued (Oct 2025).
+  Satellite campuses linked to their charter through SEDREF parent IDs. Enrollment: NYSED 2025–26 BEDS Day count, reported per charter, so satellite campuses show their whole charter's total.
+  Grades served: SEDREF school directory. Network: charters sharing a website domain in SEDREF, plus name rules for a few large networks.
+  Schools that opened in fall 2026 have no enrollment yet. Data assembled <span id="generated"></span>.
+  Methodology and code: see the notebooks in this repository.
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+<script>
+const DATA_URL = "data/processed/schools.json";
+const PALETTE = ["#1f77b4", "#d62728", "#2ca02c", "#9467bd", "#ff7f0e", "#17becf", "#8c564b", "#e377c2"];
+const OTHER_NET = "#7f7f7f", INDEPENDENT = "#bcbcbc";
+const COLUMNS = [
+  ["name", "School"], ["network", "Network"], ["borough", "Borough"], ["district", "District", "num"],
+  ["grades", "Grades"], ["enrollment", "Charter enrollment", "num"], ["charter_sites", "Sites in charter", "num"],
+  ["year_founded", "Founded", "num"], ["authorizer", "Authorizer"], ["address", "Address"]
+];
+const GRADE_ORDER = ["PK", "K", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12"];
+const LEVELS = { elem: [0, 6], middle: [7, 9], high: [10, 13] };
+
+let schools = [], filtered = [], netColor = {}, sortKey = "name", sortAsc = true;
+const markers = new Map();
+const fmt = n => n == null ? "–" : n.toLocaleString("en-US");
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const titleAddr = s => (s || "").toLowerCase().replace(/\b[a-z]/g, c => c.toUpperCase()).replace(/\b(\d+)(St|Nd|Rd|Th)\b/g, (m, d, x) => d + x.toLowerCase());
+
+const map = L.map("map", { scrollWheelZoom: false }).setView([40.72, -73.93], 11);
+const ESRI = "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/";
+L.tileLayer(ESRI + "World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}", {
+  maxZoom: 16, attribution: "Basemap &copy; Esri, HERE, Garmin, &copy; OpenStreetMap contributors"
+}).addTo(map);
+L.tileLayer(ESRI + "World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}", { maxZoom: 16, pane: "shadowPane" }).addTo(map);
+map.on("click", () => map.scrollWheelZoom.enable());
+const cluster = L.markerClusterGroup({
+  showCoverageOnHover: false, maxClusterRadius: 40, spiderfyOnMaxZoom: true,
+  iconCreateFunction: c => {
+    const n = c.getChildCount(), size = n < 10 ? 28 : n < 50 ? 34 : 40;
+    return L.divIcon({ html: `<span>${n}</span>`, className: "cluster", iconSize: [size, size] });
+  }
+});
+map.addLayer(cluster);
+
+function gradeRange(g) {
+  if (!g) return null;
+  const parts = g.replace(" + ungraded", "").split("–");
+  const lo = GRADE_ORDER.indexOf(parts[0]), hi = GRADE_ORDER.indexOf(parts[parts.length - 1]);
+  return lo < 0 ? null : [lo, hi < 0 ? lo : hi];
+}
+
+function enrollmentText(s) {
+  if (s.enrollment == null) return s.map_status === "new_2026" ? "Not yet reported (new in 2026)" : "Not reported";
+  return s.charter_sites > 1 ? `${fmt(s.enrollment)} <span class="k">(whole charter, ${s.charter_sites} sites)</span>` : fmt(s.enrollment);
+}
+
+function tipHtml(s, full) {
+  const rows = [
+    ["Network", s.network],
+    ["Grades", s.grades || "Not reported"],
+    ["Enrollment", enrollmentText(s)],
+    ["Founded", s.year_founded ?? "–"]
+  ];
+  if (full) {
+    if (s.site_type === "satellite") rows.unshift(["Campus of", s.charter]);
+    rows.push(["Authorizer", s.authorizer], ["Charter renewal due", s.charter_expires || "–"],
+              ["Address", `${titleAddr(s.address)}, ${s.borough} ${s.zip}`], ["District", s.district ?? "–"]);
+  }
+  const badge = s.map_status === "new_2026" ? '<span class="badge">New 2026</span>' : "";
+  return `<div class="tip"><h3>${esc(s.name)}${badge}</h3>` +
+    rows.map(([k, v]) => `<div class="row"><span class="k">${k}:</span> ${k === "Enrollment" ? v : esc(v)}</div>`).join("") +
+    (s.notes ? `<div class="note">${esc(s.notes)}</div>` : "") + "</div>";
+}
+
+function buildMarkers() {
+  schools.filter(s => s.show_on_map).forEach(s => {
+    const m = L.circleMarker([s.lat, s.lon], {
+      radius: 7, weight: 1.5, color: "#ffffff", fillColor: netColor[s.network] || OTHER_NET, fillOpacity: s.map_status === "new_2026" ? 0.55 : 0.95
+    });
+    m.bindTooltip(tipHtml(s, false), { direction: "top", offset: [0, -6] });
+    m.bindPopup(tipHtml(s, true), { maxWidth: 320 });
+    markers.set(s.id, m);
+  });
+}
+
+function setupColors() {
+  const counts = {};
+  schools.forEach(s => { if (s.network !== "Independent") counts[s.network] = (counts[s.network] || 0) + 1; });
+  const top = Object.entries(counts).sort((a, b) => b[1] - a[1]).slice(0, PALETTE.length).map(e => e[0]);
+  top.forEach((n, i) => netColor[n] = PALETTE[i]);
+  netColor["Independent"] = INDEPENDENT;
+  const legend = L.control({ position: "bottomright" });
+  legend.onAdd = () => {
+    const d = L.DomUtil.create("div", "legend");
+    d.innerHTML = top.map(n => `<div><i style="background:${netColor[n]}"></i>${esc(n)}</div>`).join("") +
+      `<div><i style="background:${OTHER_NET}"></i>Other networks</div><div><i style="background:${INDEPENDENT}"></i>Independent</div>` +
+      `<div><i style="background:#999;opacity:.5"></i>Faded = new in 2026</div><div><i style="background:rgba(31,78,121,.85)"></i>Group of nearby schools (click to expand)</div>`;
+    return d;
+  };
+  legend.addTo(map);
+}
+
+function fillSelect(id, values) {
+  const sel = document.getElementById(id);
+  values.forEach(v => sel.insertAdjacentHTML("beforeend", `<option>${esc(v)}</option>`));
+}
+
+function readFilters() {
+  return {
+    q: document.getElementById("f-search").value.trim().toLowerCase(),
+    borough: document.getElementById("f-borough").value,
+    network: document.getElementById("f-network").value,
+    level: document.getElementById("f-level").value,
+    from: parseInt(document.getElementById("f-from").value) || null,
+    to: parseInt(document.getElementById("f-to").value) || null,
+    includeNew: document.getElementById("f-new").checked,
+    viewOnly: document.getElementById("f-view").checked
+  };
+}
+
+function matches(s, f) {
+  if (!s.show_on_map) return false;
+  if (!f.includeNew && s.map_status === "new_2026") return false;
+  if (f.borough && s.borough !== f.borough) return false;
+  if (f.network && s.network !== f.network) return false;
+  if (f.from && (s.year_founded == null || s.year_founded < f.from)) return false;
+  if (f.to && (s.year_founded == null || s.year_founded > f.to)) return false;
+  if (f.level) {
+    const r = gradeRange(s.grades), [lo, hi] = LEVELS[f.level];
+    if (!r || r[1] < lo || r[0] > hi - 1) return false;
+  }
+  if (f.q && !`${s.name} ${s.charter} ${s.network} ${s.address}`.toLowerCase().includes(f.q)) return false;
+  return true;
+}
+
+function update() {
+  const f = readFilters();
+  filtered = schools.filter(s => matches(s, f));
+  cluster.clearLayers();
+  cluster.addLayers(filtered.map(s => markers.get(s.id)));
+
+  const charters = new Map();
+  filtered.forEach(s => charters.set(s.charter, s.enrollment));
+  const students = [...charters.values()].reduce((a, b) => a + (b || 0), 0);
+  document.getElementById("k-sites").textContent = fmt(filtered.length);
+  document.getElementById("k-charters").textContent = fmt(charters.size);
+  document.getElementById("k-students").textContent = fmt(students);
+  document.getElementById("k-networks").textContent = fmt(new Set(filtered.filter(s => s.network !== "Independent").map(s => s.network)).size);
+  document.getElementById("k-indep").textContent = fmt(filtered.filter(s => s.network === "Independent").length);
+  renderTable();
+}
+
+function tableRows() {
+  let rows = filtered;
+  if (readFilters().viewOnly) {
+    const b = map.getBounds();
+    rows = rows.filter(s => b.contains([s.lat, s.lon]));
+  }
+  const dir = sortAsc ? 1 : -1;
+  return [...rows].sort((a, b) => {
+    const x = a[sortKey], y = b[sortKey];
+    if (x == null) return 1; if (y == null) return -1;
+    return (typeof x === "number" ? x - y : String(x).localeCompare(String(y))) * dir;
+  });
+}
+
+function renderTable() {
+  document.getElementById("t-head").innerHTML = COLUMNS.map(([k, label, cls]) =>
+    `<th data-key="${k}" class="${cls || ""}">${label} <span class="arrow">${k === sortKey ? (sortAsc ? "▲" : "▼") : ""}</span></th>`).join("");
+  const rows = tableRows();
+  document.getElementById("t-body").innerHTML = rows.map(s => `<tr data-id="${s.id}">` + COLUMNS.map(([k, , cls]) => {
+    let v = s[k];
+    if (k === "enrollment") v = v == null ? "–" : fmt(v);
+    if (k === "address") v = titleAddr(v);
+    if (k === "name" && s.map_status === "new_2026") return `<td>${esc(v)} <span class="badge">New 2026</span></td>`;
+    return `<td class="${cls || ""}">${esc(v ?? "–")}</td>`;
+  }).join("") + "</tr>").join("");
+  document.getElementById("t-count").textContent = `${fmt(rows.length)} of ${fmt(schools.filter(s => s.show_on_map).length)} sites`;
+}
+
+function downloadCsv() {
+  const cols = ["id", "name", "site_type", "charter", "network", "address", "city", "zip", "borough", "district", "lat", "lon",
+                "grades", "enrollment", "enrollment_year", "charter_sites", "year_founded", "authorizer", "charter_expires", "map_status", "notes"];
+  const q = v => { const s = v == null ? "" : String(v); return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s; };
+  const csv = [cols.join(","), ...tableRows().map(s => cols.map(c => q(s[c])).join(","))].join("\n");
+  const blob = new Blob(["﻿" + csv], { type: "text/csv;charset=utf-8" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = `nyc_charter_schools_${new Date().toISOString().slice(0, 10)}.csv`;
+  document.body.appendChild(a); a.click(); a.remove();
+}
+
+document.getElementById("t-head").addEventListener("click", e => {
+  const th = e.target.closest("th"); if (!th) return;
+  const k = th.dataset.key;
+  sortAsc = sortKey === k ? !sortAsc : true; sortKey = k;
+  renderTable();
+});
+document.getElementById("t-body").addEventListener("click", e => {
+  const tr = e.target.closest("tr"); if (!tr) return;
+  const m = markers.get(tr.dataset.id);
+  document.getElementById("map").scrollIntoView({ behavior: "smooth", block: "center" });
+  cluster.zoomToShowLayer(m, () => m.openPopup());
+});
+["f-search", "f-borough", "f-network", "f-level", "f-from", "f-to", "f-new", "f-view"].forEach(id =>
+  document.getElementById(id).addEventListener("input", update));
+document.getElementById("reset").addEventListener("click", () => {
+  document.querySelectorAll(".filters input[type=search], .filters input[type=number]").forEach(i => i.value = "");
+  document.querySelectorAll(".filters select").forEach(s => s.value = "");
+  document.getElementById("f-new").checked = true; document.getElementById("f-view").checked = false;
+  map.setView([40.72, -73.93], 11); update();
+});
+document.getElementById("download").addEventListener("click", downloadCsv);
+map.on("moveend", () => { if (readFilters().viewOnly) renderTable(); });
+
+fetch(DATA_URL).then(r => r.json()).then(d => {
+  schools = d.schools;
+  document.getElementById("generated").textContent = d.generated;
+  setupColors();
+  buildMarkers();
+  fillSelect("f-borough", [...new Set(schools.map(s => s.borough).filter(Boolean))].sort());
+  fillSelect("f-network", [...new Set(schools.map(s => s.network))].filter(n => n !== "Independent").sort().concat(["Independent"]));
+  update();
+}).catch(err => {
+  document.getElementById("map").innerHTML = `<p style="padding:16px">Could not load ${DATA_URL}. If you opened this file directly from your computer, run <code>python -m http.server</code> in the project folder and open http://localhost:8000 instead.</p>`;
+  console.error(err);
+});
+</script>
+</body>
+</html>

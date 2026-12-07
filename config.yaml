@@ -1,0 +1,40 @@
+project:
+  name: NYC Charter School Map
+  boroughs: [Bronx, Brooklyn, Manhattan, Queens, Staten Island]
+  nyc_counties: [Bronx, Kings, New York, Queens, Richmond]
+
+sources:
+  nys_gis_charters:
+    description: Charter school point locations (NYS ITS / NYSED)
+    url: https://nysgeohub.ny.gov/arcgis/rest/services/Education/NYS_Schools/FeatureServer/3
+    type: arcgis_featureserver
+  nysed_directory:
+    description: Official charter directory, authorizer, years in operation (Excel)
+    url: https://nysed.gov/charter-schools/charter-schools-directory
+    type: landing_page
+  nysed_issued_list:
+    description: BEDS code, date opened, charter expiration, open status (PDF)
+    url: https://www.nysed.gov/sites/default/files/programs/charter-schools/all-nys-charter-schools-issued-10-02-25.pdf
+    type: pdf
+  charter_center_networks:
+    description: Network (CMO) affiliation, DBN, neighborhood; last updated 2022, verify
+    url: https://nyccharterschools.org/download-raw-data/
+    type: landing_page
+  nces_ccd:
+    description: Enrollment, grade span, coordinates, charter flag (federal)
+    url: https://nces.ed.gov/programs/edge/Geographic/SchoolLocations
+    type: landing_page
+  nysed_issued_current:
+    description: Charters issued, with status sections (NYSED list of charters issued, updated Oct 2, 2025)
+    url: https://www.nysed.gov/sites/default/files/programs/charter-schools/all-nys-charter-schools-issued-10-02-25.pdf
+    type: pdf
+
+join:
+  primary_key: beds_code
+  fallback_key: dbn
+  fuzzy_name_threshold: 90
+
+  sedref_nyc_parents:
+    description: SEDREF report, Active NYC Public Institutions with Parent ID and Parent Name (manual CSV download, refreshed nightly)
+    url: https://eservices.nysed.gov/sedreports/
+    type: manual_download

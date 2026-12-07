@@ -1,0 +1,10 @@
+pandas
+requests
+openpyxl
+pdfplumber
+rapidfuzz
+pyyaml
+jupyterlab
+ipykernel
+truststore
+access-parser

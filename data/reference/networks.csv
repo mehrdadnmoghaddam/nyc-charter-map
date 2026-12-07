@@ -1,0 +1,46 @@
+match_type,pattern,network
+domain,successacademies.org,Success Academy
+domain,achievementfirst.org,Achievement First
+domain,ascendlearning.org,Ascend Public Charter Schools
+domain,uncommonschools.org,Uncommon Schools
+domain,unitedcharter.org,United Charter High Schools
+domain,explorenetwork.org,Explore Schools
+domain,kippnyc.org,KIPP NYC
+domain,democracyprep.org,Democracy Prep
+domain,zetaschools.org,Zeta Charter Schools
+domain,urbandove.org,Urban Dove Team Charter Schools
+domain,flacsnyc.com,Family Life Academy Charter Schools
+domain,classicalcharterschools.org,Classical Charter Schools
+domain,brooklynprospect.org,Brooklyn Prospect Charter Schools
+domain,excellenceschools.org,Excellence Community Schools
+domain,excellencecommunityschools.org,Excellence Community Schools
+domain,wearedream.org,DREAM
+domain,ambercharter.org,Amber Charter Schools
+domain,owncs.org,Our World Neighborhood Charter Schools
+domain,brillaschools.org,Brilla Public Charter Schools
+domain,harlemvillageacademies.org,Harlem Village Academies
+domain,bronxbetterlearning.org,Bronx Charter School for Better Learning
+domain,eastharlemscholars.org,East Harlem Scholars Academy
+domain,centralqueensacademy.org,Central Queens Academy
+domain,nycacharterschool.org,New York Center for Autism Charter Schools
+domain,hccs-nys.org,Hellenic Classical Charter Schools
+domain,hczpromise.org,Harlem Children's Zone Promise Academy
+domain,gugcs.org,Growing Up Green Charter Schools
+domain,ncschools.org,Neighborhood Charter Schools
+domain,rencharters.org,Renaissance Charter Schools
+domain,storefrontacademycs.org,Storefront Academy
+name,\bSUCCESS ACAD,Success Academy
+name,\bACHIEVEMENT FIRST\b,Achievement First
+name,\bASCEND\b,Ascend Public Charter Schools
+name,\bUNCOMMON\b,Uncommon Schools
+name,\bKIPP\b,KIPP NYC
+name,\bZETA\b,Zeta Charter Schools
+name,\bICAHN\b,Icahn Charter Schools
+name,\bEXPLORE\b|\bMINISINK\b,Explore Schools
+name,\bURBAN DOVE\b,Urban Dove Team Charter Schools
+name,SOUTH BRONX CLASSICAL,Classical Charter Schools
+name,BRONX CHARTER SCHOOL FOR EXCELLENCE,Excellence Community Schools
+name,\bDEMOCRACY PREP\b,Democracy Prep
+name,\bBRILLA\b,Brilla Public Charter Schools
+name,UNITED CHARTER HIGH SCHOOL,United Charter High Schools
+override,331700861038,Success Academy

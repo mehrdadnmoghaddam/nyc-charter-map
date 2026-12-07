@@ -1,0 +1,329 @@
+inst_id,beds_code,name,authorizer,district,date_opened,charter_expires,is_open,is_conversion,status,year_opened,is_nyc,charter_district
+800000064236,320700860957,Academic Leadership Charter School,SUNY,New York City Community School District # 7,2009-09-24,2028-06-30,True,False,open,2009,True,7
+800000070183,343000860998,Academy of the City Charter School,SUNY,New York City Community School District #30,2011-09-01,2029-07-31,True,False,open,2011,True,30
+800000056172,320700860852,Access Bronx Charter School,Board of Regents,New York City Community School District # 7,2004-09-09,2029-06-30,True,False,open,2004,True,7
+800000063975,331900860933,Achievement First Apollo Charter School,SUNY,New York City Community School District #19,2010-08-01,2030-07-31,True,False,open,2010,True,19
+800000070171,331900860993,Achievement First Aspire Charter School,SUNY,New York City Community School District #19,2013-08-15,2030-07-31,True,False,open,2013,True,19
+800000061077,332300860912,Achievement First Brownsville Charter School,SUNY,New York City Community School District #23,2008-08-27,2030-07-31,True,False,open,2008,True,23
+800000058356,331700860879,Achievement First Crown Heights Charter School,SUNY,New York City Community School District #17,2005-08-01,2030-07-31,True,False,open,2005,True,17
+800000058357,331900860880,Achievement First East New York Charter School,SUNY,New York City Community School District #19,2005-09-01,2030-07-31,True,False,open,2005,True,19
+800000059324,331300860902,Achievement First Endeavor Charter School,SUNY,New York City Community School District #13,2006-08-30,2030-07-31,True,False,open,2006,True,13
+800000084523,331600861082,Achievement First Legacy Charter School,SUNY,New York City Community School District #16,2021-09-01,2030-07-31,True,False,open,2021,True,16
+800000082611,331900861072,Achievement First Linden Charter School,SUNY,New York City Community School District #19,2014-09-01,2030-07-31,True,False,open,2014,True,19
+800000076142,333200861045,Achievement First North Brooklyn Preparatory Charter School,SUNY,New York City Community School District #32,2014-09-01,2030-07-31,True,False,open,2014,True,32
+800000084525,333200861086,Achievement First Voyager Charter School,SUNY,New York City Community School District #32,2016-09-01,2030-07-31,True,False,open,2016,True,32
+800000059570,333200860906,Achievement First-Bushwick Charter School,SUNY,New York City Community School District #32,2006-09-01,2030-07-31,True,False,open,2006,True,32
+800000090717,320900861154,AECI II: NYC CHS for Computer Engineering & Innovation,Board of Regents,New York City Community School District # 9,2019-09-03,2029-06-30,True,False,open,2019,True,9
+800000047051,310400860806,Amber Charter School East Harlem,SUNY,New York City Community School District # 4,2000-09-07,2026-07-31,True,False,open,2000,True,4
+800000091164,310600861176,Amber Charter School Inwood,SUNY,New York City Community School District # 6,2021-09-01,2026-07-31,True,False,open,2021,True,6
+800000084247,321000861074,Amber Charter School Kingsbridge,SUNY,New York City Community School District #10,2016-09-01,2026-07-31,True,False,open,2016,True,10
+800000082483,320700861062,American Dream Charter School,Board of Regents,New York City Community School District # 7,2014-08-25,2029-06-30,True,False,open,2014,True,7
+800000083985,321000861075,Atmosphere Academy Public Charter School,SUNY,New York City Community School District #10,2015-08-24,2030-07-31,True,False,open,2015,True,10
+800000067232,331600860971,Bedford Stuyvesant New Beginnings Charter School,NYC DOE,New York City Community School District #16,2010-09-01,2028-06-30,True,False,open,2010,True,16
+800000093167,331600861197,Bedford Stuyvesant New Beginnings Charter School 2,SUNY,New York City Community School District #16,2024-09-01,2029-07-31,True,False,open,2024,True,16
+800000071156,331400861021,Beginning with Children Charter School II,SUNY,New York City Community School District #14,2012-09-04,2027-07-31,True,False,open,2012,True,14
+800000061079,320700860915,"BGLIG Charter School, The Shirley Rodriguez-Remeneski School",NYC DOE,New York City Community School District # 7,2008-09-03,2029-06-30,True,False,open,2008,True,7
+800000090246,321200861143,BOLD Charter School,Board of Regents,New York City Community School District #12,2019-08-14,2029-06-30,True,False,open,2019,True,12
+800000071084,320700860994,Boys Preparatory Charter School of New York,SUNY,New York City Community School District # 7,2014-09-01,2030-07-31,True,False,open,2014,True,7
+800000090253,353100861144,Bridge Preparatory Charter School,Board of Regents,New York City Community School District #31,2019-08-29,2027-06-30,True,False,open,2019,True,31
+800000090773,321000861160,Brilla Caritas Charter School,SUNY,New York City Community School District #10,2020-08-01,2030-07-31,True,False,open,2020,True,10
+800000074675,320700861014,Brilla College Preparatory Charter School,SUNY,New York City Community School District # 7,2013-08-21,2030-07-31,True,False,open,2013,True,7
+800000090774,320900861161,Brilla Pax Charter School,SUNY,New York City Community School District # 9,2020-08-01,2030-07-31,True,False,open,2020,True,9
+800000087930,320700861106,Brilla Veritas Charter School,SUNY,New York City Community School District # 7,2017-08-14,2030-07-31,True,False,open,2017,True,7
+800000061090,320900860913,Bronx Academy of Promise Charter School,NYC DOE,New York City Community School District # 9,2008-09-01,2028-06-30,True,False,open,2008,True,9
+800000090719,320800861155,Bronx Arts and Science Charter School,Board of Regents,New York City Community School District # 8,2019-08-26,2029-06-30,True,False,open,2019,True,8
+800000056593,321100860855,Bronx Charter School for Better Learning,SUNY,New York City Community School District #11,2003-09-20,2028-07-31,True,False,open,2003,True,11
+800000083986,321100861076,Bronx Charter School for Better Learning II,SUNY,New York City Community School District #11,2015-09-09,2028-07-31,True,False,open,2015,True,11
+800000056707,321100860859,Bronx Charter School for Excellence,SUNY,New York City Community School District #11,2004-08-01,2029-07-31,True,False,open,2004,True,11
+800000086903,321100861103,Bronx Charter School for Excellence 2,SUNY,New York City Community School District #11,2016-08-01,2029-07-31,True,False,open,2016,True,11
+800000088149,321100861115,Bronx Charter School for Excellence 3,SUNY,New York City Community School District #11,2017-08-01,2029-07-31,True,False,open,2017,True,11
+800000089003,321100861120,Bronx Charter School for Excellence 4,SUNY,New York City Community School District #11,2018-08-01,2029-07-31,True,False,open,2018,True,11
+800000089004,321000861121,Bronx Charter School for Excellence 5,SUNY,New York City Community School District #10,2019-08-01,2029-07-31,True,False,open,2019,True,10
+800000055808,320800860846,Bronx Charter School for the Arts,Board of Regents,New York City Community School District # 8,2003-09-01,2029-06-30,True,False,open,2003,True,8
+800000061078,321000860914,Bronx Community Charter School,NYC DOE,New York City Community School District #10,2008-09-02,2030-06-30,True,False,open,2008,True,10
+800000055860,320900860807,Bronx Preparatory Charter School,SUNY,New York City Community School District # 9,2001-08-02,2029-06-30,True,False,open,2001,True,9
+800000061080,332300860916,Brooklyn Ascend Charter School,SUNY,New York City Community School District #23,2008-09-02,2029-07-31,True,False,open,2008,True,23
+800000091165,331800861177,Brooklyn Ascend Charter School 6,SUNY,New York City Community School District #18,2024-09-01,2029-07-31,True,False,open,2024,True,18
+800000044900,331400860809,Brooklyn Charter School (The),NYC DOE,New York City Community School District #14,2000-09-01,2030-06-30,True,False,open,2000,True,14
+800000068331,332200860978,Brooklyn Dreams Charter School,SUNY,New York City Community School District #22,2010-09-01,2028-07-31,True,False,open,2010,True,22
+800000088150,331600861112,Brooklyn Emerging Leaders Academy Charter School,SUNY,New York City Community School District #16,2017-07-01,2027-07-31,True,False,open,2017,True,16
+800000056456,331600860847,Brooklyn Excelsior Charter School,SUNY,New York City Community School District #16,2003-09-01,2028-07-31,True,False,open,2003,True,16
+800000082484,331300861063,Brooklyn Laboratory Charter School,Board of Regents,New York City Community School District #13,2014-09-01,2029-06-30,True,False,open,2014,True,13
+800000083987,331300861077,Brooklyn Prospect Charter School - CSD 13,SUNY,New York City Community School District #13,2016-09-01,2026-07-31,True,False,open,2016,True,13
+800000083989,331300861079,Brooklyn Prospect Charter School - CSD 13.2,SUNY,New York City Community School District #13,2015-08-24,2026-07-31,True,False,open,2015,True,13
+800000063976,331800860935,Brooklyn Prospect Charter School - CSD 15,SUNY,New York City Community School District #18,2009-08-01,2026-07-31,True,False,open,2009,True,18
+800000090775,331500861162,Brooklyn Prospect Charter School - CSD 15.2,SUNY,New York City Community School District #15,2019-09-01,2026-07-31,True,False,open,2019,True,15
+800000090721,331500861156,Brooklyn RISE Charter School,Board of Regents,New York City Community School District #15,2019-08-26,2029-06-30,True,False,open,2019,True,15
+800000064237,331900860958,Brooklyn Scholars Charter School,NYC DOE,New York City Community School District #19,2009-09-10,2030-06-30,True,False,open,2009,True,19
+800000071074,331500861011,Brooklyn Urban Garden Charter School,Board of Regents,New York City Community School District #15,2013-08-26,2026-06-30,True,False,open,2013,True,15
+800000069913,310200860992,Broome Street Academy Charter High School,SUNY,New York City Community School District # 2,2011-09-01,2026-07-31,True,False,open,2011,True,2
+800000064233,332300860954,Brownsville Ascend Charter School,SUNY,New York City Community School District #23,2009-09-08,2029-07-31,True,False,open,2009,True,23
+800000063979,332300860939,Brownsville Collegiate Charter School,SUNY,New York City Community School District #23,2009-08-01,2026-07-31,True,False,open,2009,True,23
+800000067493,333200860987,Bushwick Ascend Charter School,SUNY,New York City Community School District #32,2010-09-07,2029-07-31,True,False,open,2010,True,32
+800000072840,331800861033,Canarsie Ascend Charter School,SUNY,New York City Community School District #18,2013-09-03,2029-07-31,True,False,open,2013,True,18
+800000084243,310500861081,Capital Preparatory (CP) Harlem Charter School,SUNY,New York City Community School District # 5,2016-09-01,2026-06-30,True,False,open,2016,True,5
+800000090780,321100861163,Capital Preparatory Bronx Charter School,SUNY,New York City Community School District #11,2020-08-01,2025-07-31,True,False,open,2020,True,11
+800000089573,321000861130,Cardinal McCloskey Community Charter School,SUNY,New York City Community School District #10,2019-08-01,2027-07-31,True,False,open,2019,True,10
+800000076143,332200861050,Central Brooklyn Ascend Charter School,SUNY,New York City Community School District #22,2014-09-01,2029-07-31,True,False,open,2014,True,22
+800000071161,342400861025,Central Queens Academy Charter School,SUNY,New York City Community School District #24,2012-08-27,2027-07-31,True,False,open,2012,True,24
+800000093168,342400861198,Central Queens Academy Charter School II,SUNY,New York City Community School District #24,2024-09-01,2029-07-31,True,False,open,2024,True,24
+800000067496,342700860990,Challenge Preparatory Charter School,NYC DOE,New York City Community School District #27,2010-08-25,2028-06-30,True,False,open,2010,True,27
+800000082485,321000861064,Charter High School for Law and Social Justice,Board of Regents,New York City Community School District #10,2015-09-02,2027-06-30,True,False,open,2015,True,10
+800000071164,321200861026,Children's Aid College Prep Charter School,SUNY,New York City Community School District #12,2012-08-29,2027-07-31,True,False,open,2012,True,12
+800000082486,331900861065,Collegiate Academy for Mathematics and Personal Awareness CS,Board of Regents,New York City Community School District #19,2016-08-24,2027-06-30,True,False,open,2016,True,19
+800000045417,331300860810,Community Partnership Charter School,SUNY,New York City Community School District #13,2000-09-05,2027-07-31,True,False,open,2000,True,13
+800000059312,331300860893,Community Roots Charter School,NYC DOE,New York City Community School District #13,2006-09-07,2030-06-30,True,False,open,2006,True,13
+800000082487,331300861066,Compass Charter School,Board of Regents,New York City Community School District #13,2014-09-01,2029-06-30,True,False,open,2014,True,13
+800000063971,332100860949,Coney Island Preparatory Public Charter School,SUNY,New York City Community School District #21,2009-08-31,2028-06-30,True,False,open,2009,True,21
+800000090254,320700861145,Creo College Preparatory Charter School,Board of Regents,New York City Community School District # 7,2019-08-28,2029-06-30,True,False,open,2019,True,7
+800000067494,331800860988,Cultural Arts Academy Charter School at Spring Creek,NYC DOE,New York City Community School District #18,2010-09-07,2026-06-30,True,False,open,2010,True,18
+800000089574,331900861131,Cypress Hills Ascend Charter School,SUNY,New York City Community School District #19,2018-09-01,2029-07-31,True,False,open,2018,True,19
+800000070174,321200861001,Democracy Prep Endurance Charter School,SUNY,New York City Community School District #12,2012-08-20,2029-07-31,True,False,open,2012,True,12
+800000067495,310500860989,Democracy Prep Harlem Charter School,SUNY,New York City Community School District # 5,2010-09-01,2029-07-31,True,False,open,2010,True,5
+800000059313,310500860894,Democracy Preparatory Charter School,SUNY,New York City Community School District # 5,2006-08-20,2029-07-31,True,False,open,2006,True,5
+800000067013,321200860965,Dr. Richard Izquierdo Health and Science Charter School,NYC DOE,New York City Community School District #12,2010-09-01,2027-06-30,True,False,open,2010,True,12
+800000061082,310400860919,DREAM Charter School East Harlem,SUNY,New York City Community School District # 4,2008-09-02,2029-07-31,True,False,open,2008,True,4
+800000090789,320900861166,DREAM Charter School Highbridge,SUNY,New York City Community School District # 9,2022-08-20,2027-07-31,True,False,open,2022,True,9
+800000090791,320700861167,DREAM Charter School Mott Haven,SUNY,New York City Community School District # 7,2019-08-20,2029-07-31,True,False,open,2019,True,7
+800000090795,320700861169,Earl Monroe New Renaissance Basketball Academy Charter School,SUNY,New York City Community School District # 7,2021-08-01,2026-07-31,True,False,open,2021,True,7
+800000089927,353100861136,Early College Charter School,Board of Regents,New York City Community School District #31,2018-08-01,2027-07-31,True,False,open,2018,True,31
+800000089575,331900861132,East Brooklyn Ascend Charter School,SUNY,New York City Community School District #19,2019-09-01,2029-07-31,True,False,open,2019,True,19
+800000090784,331800861165,East Flatbush Ascend Charter School,SUNY,New York City Community School District #18,2019-09-01,2029-07-31,True,False,open,2019,True,18
+800000070176,310400860995,East Harlem Scholars Academy Charter School,SUNY,New York City Community School District # 4,2011-09-01,2028-07-31,True,False,open,2011,True,4
+800000076141,310400861046,East Harlem Scholars Academy Charter School II,SUNY,New York City Community School District # 4,2013-08-26,2028-07-31,True,False,open,2013,True,4
+800000087934,331300861110,Edmund W. Gordon Brooklyn Laboratory Charter School,Board of Regents,New York City Community School District #13,2018-09-01,2026-06-30,True,False,open,2018,True,13
+800000089576,342400861133,Elm Community Charter School,SUNY,New York City Community School District #24,2018-08-01,2028-07-31,True,False,open,2018,True,24
+800000067236,331600860975,"Ember CS for Mindful Education, Innovation and Transformation",NYC DOE,New York City Community School District #16,2011-09-01,2030-06-30,True,False,open,2011,True,16
+800000089569,320800861126,Emblaze Academy Charter School,Board of Regents,New York City Community School District # 8,2018-07-01,2026-06-30,True,False,open,2018,True,8
+800000064235,321100860956,Equality Charter School,NYC DOE,New York City Community School District #11,2009-09-01,2030-06-30,True,False,open,2009,True,11
+800000048424,331700860841,Explore Charter School,SUNY,New York City Community School District #17,2002-08-22,2029-07-31,True,False,open,2002,True,17
+800000063972,331700860950,Explore Empower Charter School,SUNY,New York City Community School District #17,2009-09-09,2029-07-31,True,False,open,2009,True,17
+800000070559,331800860702,Explore Excel Charter School,SUNY,New York City Community School District #18,2011-09-01,2029-07-31,True,False,open,2011,True,18
+800000046302,320900860839,Family Life Academy Charter School,SUNY,New York City Community School District # 9,2001-09-01,2027-07-31,True,False,open,2001,True,9
+800000071155,320700861028,Family Life Academy Charter School II,SUNY,New York City Community School District # 7,2012-09-05,2027-07-31,True,False,open,2012,True,7
+800000082610,320700861070,Family Life Academy Charter School III,SUNY,New York City Community School District # 7,2014-09-01,2027-07-31,True,False,open,2014,True,7
+800000091166,320900861178,Family Life Academy Charter Schools High School,SUNY,New York City Community School District # 9,2022-09-01,2027-07-31,True,False,open,2022,True,9
+800000090781,331700861164,Flatbush Ascend Charter School,SUNY,New York City Community School District #17,2019-09-01,2029-07-31,True,False,open,2019,True,17
+800000088152,342400861113,Forte Preparatory Academy Charter School,SUNY,New York City Community School District #24,2017-08-23,2027-07-31,True,False,open,2017,True,24
+800000058358,310300860881,Future Leaders Institute Charter School,NYC DOE,New York City Community School District # 3,2005-07-01,2026-06-30,True,True,open,2005,True,3
+800000057553,321200860866,Girls Preparatory Charter School of New York,SUNY,New York City Community School District #12,2005-08-24,2030-07-31,True,False,open,2005,True,12
+800000064291,320800860940,Girls Preparatory Charter School of the Bronx,SUNY,New York City Community School District # 8,2009-08-02,2030-07-31,True,False,open,2009,True,8
+800000091167,321000861179,Girls Preparatory Charter School of the Bronx II,SUNY,New York City Community School District #10,2020-08-01,2030-07-31,True,False,open,2020,True,10
+800000071075,310500861012,Global Community Charter School,Board of Regents,New York City Community School District # 5,2012-09-04,2027-06-30,True,False,open,2012,True,5
+800000057943,320800860872,Grand Concourse Academy Charter School,SUNY,New York City Community School District # 8,2004-09-01,2029-07-21,True,False,open,2004,True,8
+800000075841,310200861055,Great Oaks Kathleen Sherry Charter School,Board of Regents,New York City Community School District # 2,2013-08-26,2028-06-30,True,False,open,2013,True,2
+800000063974,343000860952,Growing Up Green Charter School,NYC DOE,New York City Community School District #30,2009-09-01,2027-06-30,True,False,open,2009,True,30
+800000086908,342800860824,Growing up Green Charter School II,Board of Regents,New York City Community School District #28,2016-09-01,2029-06-30,True,False,open,2016,True,28
+800000047167,310400860812,Harbor Science and Arts Charter School,SUNY,New York City Community School District # 4,2000-09-01,2027-07-31,True,False,open,2000,True,4
+800000057519,310500860864,Harlem Children’s Zone Promise Academy Charter School,NYC DOE,New York City Community School District # 5,2004-09-07,2029-06-30,True,False,open,2004,True,5
+800000058981,310500860886,Harlem Children’s Zone Promise Academy II Charter School,NYC DOE,New York City Community School District # 5,2005-09-09,2029-06-30,True,False,open,2005,True,5
+800000058135,310300860875,Harlem Link Charter School,SUNY,New York City Community School District # 3,2005-09-05,2028-07-31,True,False,open,2005,True,3
+800000034143,310400860840,Harlem Prep Charter School,SUNY,New York City Community School District # 4,2001-09-01,2029-07-31,True,False,open,2001,True,4
+800000056181,310400860849,Harlem Village Academy East Charter School,SUNY,New York City Community School District # 4,2005-08-01,2028-07-31,True,False,open,2005,True,4
+800000056180,310500860848,Harlem Village Academy North Charter School,SUNY,New York City Community School District # 5,2003-09-07,2028-07-31,True,False,open,2003,True,5
+800000090259,310500861149,Harlem Village Academy West Charter School,SUNY,New York City Community School District # 5,2019-08-10,2028-07-31,True,False,open,2019,True,5
+800000046300,320900860823,Harriet Tubman Charter School,Board of Regents,New York City Community School District # 9,2001-09-01,2026-06-30,True,False,open,2001,True,9
+800000093170,321100861200,Haven Charter High School,SUNY,New York City Community School District #11,2025-09-01,2030-07-31,True,False,open,2025,True,11
+800000064234,332200860955,Hebrew Language Academy Charter School,NYC DOE,New York City Community School District #22,2009-08-26,2030-06-30,True,False,open,2009,True,22
+800000089045,332100861123,Hebrew Language Academy Charter School 2,Board of Regents,New York City Community School District #21,2017-09-05,2030-06-30,True,False,open,2017,True,21
+800000058308,331500860878,Hellenic Classical Charter School - Park Slope,Board of Regents,New York City Community School District #15,2005-09-16,2029-06-30,True,False,open,2005,True,15
+800000090834,353100861175,Hellenic Classical Charter School - Staten Island,Board of Regents,New York City Community School District #31,2019-09-04,2029-06-30,True,False,open,2019,True,31
+800000067233,331900860972,Hyde Leadership Charter School - Brooklyn,NYC DOE,New York City Community School District #19,2010-08-30,2028-06-30,True,False,open,2010,True,19
+800000046301,320900860835,Icahn Charter School 1,SUNY,New York City Community School District # 9,2001-08-01,2026-07-31,True,False,open,2001,True,9
+800000060418,321100860909,Icahn Charter School 2,SUNY,New York City Community School District #11,2007-09-01,2026-07-31,True,False,open,2007,True,11
+800000061091,321100860917,Icahn Charter School 3,SUNY,New York City Community School District #11,2008-09-08,2026-07-31,True,False,open,2008,True,11
+800000063983,321100860948,Icahn Charter School 4,SUNY,New York City Community School District #11,2009-09-07,2026-07-31,True,False,open,2009,True,11
+800000067237,321100860982,Icahn Charter School 5,SUNY,New York City Community School District #11,2011-09-01,2026-07-31,True,False,open,2011,True,11
+800000071154,320900861029,Icahn Charter School 6,SUNY,New York City Community School District # 9,2012-09-10,2026-07-31,True,False,open,2012,True,9
+800000071153,320800861030,Icahn Charter School 7,SUNY,New York City Community School District # 8,2013-09-11,2026-07-31,True,False,open,2013,True,8
+800000067234,332300860973,Imagine Me Leadership Charter School,NYC DOE,New York City Community School District #23,2010-09-07,2029-06-30,True,False,open,2010,True,23
+800000067032,310400860968,Innovation Charter High School,NYC DOE,New York City Community School District # 4,2010-09-07,2026-06-30,True,False,open,2010,True,4
+800000059326,321000860904,International Leadership Charter High School,SUNY,New York City Community School District #10,2006-09-11,2030-06-30,True,False,open,2006,True,10
+800000067014,310600860966,Inwood Academy for Leadership Charter School,NYC DOE,New York City Community School District # 6,2010-09-07,2029-06-30,True,False,open,2010,True,6
+800000080255,331800861146,Ivy Hill Preparatory Charter School,Board of Regents,New York City Community School District #18,2019-08-28,2029-06-30,True,False,open,2019,True,18
+800000047608,310200860819,John V. Lindsay Wildcat Academy Charter School,NYC DOE,New York City Community School District # 2,2000-09-01,2026-06-30,True,True,open,2000,True,2
+800000064491,353100860959,John W. Lavelle Preparatory Charter School,Board of Regents,New York City Community School District #31,2009-09-09,2027-06-30,True,False,open,2009,True,31
+800000034168,320700860820,KIPP Academy Charter School,NYC DOE,New York City Community School District # 7,2000-09-01,2029-06-30,True,True,open,2000,True,7
+800000058839,331700860882,KIPP Always Mentally Prepared Charter School,SUNY,New York City Community School District #17,2005-07-01,2029-07-31,True,False,open,2005,True,17
+800000091168,310300861180,KIPP Beyond Charter School,SUNY,New York City Community School District # 3,2021-08-01,2029-07-31,True,False,open,2021,True,3
+800000090260,321000861150,KIPP Bronx Charter School II,SUNY,New York City Community School District #10,2019-08-01,2029-07-31,True,False,open,2019,True,10
+800000090261,320900861151,KIPP Bronx Charter School III,SUNY,New York City Community School District # 9,2019-08-01,2029-07-31,True,False,open,2019,True,9
+800000089926,321000861135,KIPP Freedom Charter School,SUNY,New York City Community School District #10,2018-08-01,2029-07-31,True,False,open,2018,True,10
+800000058367,310500860883,KIPP Infinity Charter School,SUNY,New York City Community School District # 5,2005-07-01,2029-07-31,True,False,open,2005,True,5
+800000071076,310600861013,KIPP NYC Washington Heights Academy Charter School,SUNY,New York City Community School District # 6,2012-08-20,2029-07-31,True,False,open,2012,True,6
+800000056596,310500860858,KIPP STAR College Prep Charter School,SUNY,New York City Community School District # 5,2003-09-21,2029-07-31,True,False,open,2003,True,5
+800000061085,331600860924,La Cima Charter School,Board of Regents,New York City Community School District #16,2008-08-18,2029-06-30,True,False,open,2008,True,16
+800000090792,331800861168,Lamad Academy Charter School,SUNY,New York City Community School District #18,2020-08-01,2030-07-31,True,False,open,2020,True,18
+800000070180,331600861003,Launch Expeditionary Learning Charter School,Board of Regents,New York City Community School District #16,2012-08-22,2027-06-30,True,False,open,2012,True,16
+800000059325,320800860903,Leaders In Our Neighborhood Charter School,SUNY,New York City Community School District # 8,2006-08-30,2028-06-30,True,False,open,2006,True,8
+800000090723,331500861158,LEEP Dual Language Academy Charter School,Board of Regents,New York City Community School District #15,2019-08-26,2028-06-30,True,False,open,2019,True,15
+800000088148,320700861114,Legacy College Preparatory Charter School,SUNY,New York City Community School District # 7,2017-08-23,2027-07-31,True,False,open,2017,True,7
+800000057944,310100860873,Manhattan Charter School,SUNY,New York City Community School District # 1,2005-09-07,2029-06-30,True,False,open,2005,True,1
+800000071163,310100861031,Manhattan Charter School II,SUNY,New York City Community School District # 1,2012-08-27,2027-07-31,True,False,open,2012,True,1
+800000076137,333200861059,"Math, Engineering, and Science Academy Charter High School",Board of Regents,New York City Community School District #32,2013-08-19,2028-06-30,True,False,open,2013,True,32
+800000093171,332000861201,"Math, Engineering, and Science Academy Charter High School 2",SUNY,New York City Community School District #20,2025-09-01,2030-07-31,True,False,open,2025,True,20
+800000042390,342900860821,Merrick Academy - Queens Public Charter School,SUNY,New York City Community School District #29,2000-09-01,2030-06-30,True,False,open,2000,True,29
+800000076138,342400861048,Middle Village Preparatory Charter School,SUNY,New York City Community School District #24,2013-09-03,2028-07-31,True,False,open,2013,True,24
+800000071085,320900861004,Mott Hall Charter School,Board of Regents,New York City Community School District # 9,2012-08-27,2027-06-30,True,False,open,2012,True,9
+800000061086,320700860925,Mott Haven Academy Charter School,NYC DOE,New York City Community School District # 7,2008-09-02,2030-06-30,True,False,open,2008,True,7
+800000071078,310600861015,Neighborhood Charter School of Harlem (The),Board of Regents,New York City Community School District # 6,2012-08-20,2027-06-30,True,False,open,2012,True,6
+800000089928,320700861137,Neighborhood Charter School: Bronx,Board of Regents,New York City Community School District # 7,2019-08-01,2029-06-30,True,False,open,2019,True,7
+800000075846,331800861057,New American Academy Charter School (The),Board of Regents,New York City Community School District #18,2013-09-03,2030-06-30,True,False,open,2013,True,18
+800000071079,331500861016,New Dawn Charter High School,Board of Regents,New York City Community School District #15,2012-08-05,2027-06-30,True,False,open,2012,True,15
+800000080257,342800861147,New Dawn Charter High School II,Board of Regents,New York City Community School District #28,2019-09-04,2029-06-30,True,False,open,2019,True,28
+800000059088,310600860887,New Heights Academy Charter School,NYC DOE,New York City Community School District # 6,2005-09-01,2030-06-30,True,False,open,2005,True,6
+800000084244,353100861083,New Ventures Charter School,Board of Regents,New York City Community School District #31,2015-07-06,2029-06-30,True,False,open,2015,True,31
+800000067673,353100860984,New World Preparatory Charter School,SUNY,New York City Community School District #31,2010-09-01,2028-07-31,True,False,open,2010,True,31
+800000087932,321200861108,New York Center for Autism Charter School Bronx,SUNY,New York City Community School District #12,2017-09-06,2027-07-31,True,False,open,2017,True,12
+800000058980,310400861061,New York Center for Autism Charter School East Harlem,SUNY,New York City Community School District # 4,2005-09-06,2027-07-31,True,False,open,2005,True,4
+800000061087,320700860926,New York City Charter High School for AECI,Board of Regents,New York City Community School District # 7,2008-09-01,2029-06-30,True,False,open,2008,True,7
+800000086904,310200861104,New York City Charter School of the Arts,SUNY,New York City Community School District # 2,2016-09-01,2026-07-31,True,False,open,2016,True,2
+800000067011,310300860963,New York French-American Charter School,NYC DOE,New York City Community School District # 3,2010-09-01,2027-06-30,True,False,open,2010,True,3
+800000063771,331400860945,Northside Charter High School,Board of Regents,New York City Community School District #14,2009-08-24,2027-06-30,True,False,open,2009,True,14
+800000067031,320900860962,Nuasin Next Generation Charter School,SUNY,New York City Community School District # 9,2010-08-27,2027-06-30,True,False,open,2010,True,9
+800000057639,310300860871,Opportunity Charter School,NYC DOE,New York City Community School District # 3,2004-08-01,2017-06-30,True,False,open,2004,True,3
+800000042203,343000860836,Our World Neighborhood Charter School,SUNY,New York City Community School District #30,2002-09-01,2028-07-31,True,False,open,2002,True,30
+800000088151,342700861118,Our World Neighborhood Charter School 2,SUNY,New York City Community School District #27,2018-08-01,2028-07-31,True,False,open,2018,True,27
+800000090800,342400861170,Our World Neighborhood Charter School 3,SUNY,New York City Community School District #24,2022-09-01,2028-07-31,True,False,open,2022,True,24
+800000061098,331500860927,PAVE Academy Charter School,SUNY,New York City Community School District #15,2008-09-01,2028-06-30,True,False,open,2008,True,15
+800000057613,342700860869,Peninsula Preparatory Academy Charter School,NYC DOE,New York City Community School District #27,2004-09-08,2029-06-30,True,False,open,2004,True,27
+800000057638,321200860870,Pharos Academy Charter School,NYC DOE,New York City Community School District #12,2004-09-08,2026-06-30,True,False,open,2004,True,12
+800000042221,343000860822,Renaissance Charter School (The),NYC DOE,New York City Community School District #30,2000-09-01,2029-06-30,True,True,open,2000,True,30
+800000089571,342400861128,Renaissance Charter School 2 (The),Board of Regents,New York City Community School District #24,2020-07-01,2030-06-30,True,False,open,2020,True,24
+800000090258,353100861148,Richmond Preparatory Charter School,Board of Regents,New York City Community School District #31,2021-09-01,2026-06-30,True,False,open,2021,True,31
+800000067235,342900860974,Riverton Street Charter School,NYC DOE,New York City Community School District #29,2010-09-07,2029-06-30,True,False,open,2010,True,29
+800000067015,342800860969,Rochdale Early Advantage Charter School,NYC DOE,New York City Community School District #28,2010-09-07,2027-06-30,True,False,open,2010,True,28
+800000083429,320700861073,Rosalyn Yalow Charter School,Board of Regents,New York City Community School District # 7,2015-09-01,2028-06-30,True,False,open,2015,True,7
+800000086906,310600861101,School in the Square Public Charter School,Board of Regents,New York City Community School District # 6,2016-09-06,2026-06-30,True,False,open,2016,True,6
+800000047050,310500860804,Sisulu-Walker Charter School of Harlem,SUNY,New York City Community School District # 5,1999-09-10,2026-08-09,True,False,open,1999,True,5
+800000059317,321200860898,South Bronx Classical Charter School,Board of Regents,New York City Community School District #12,2006-08-23,2029-06-30,True,False,open,2006,True,12
+800000074677,320700861035,South Bronx Classical Charter School II,Board of Regents,New York City Community School District # 7,2013-08-21,2028-06-30,True,False,open,2013,True,7
+800000084246,320900861084,South Bronx Classical Charter School III,Board of Regents,New York City Community School District # 9,2015-08-20,2030-06-30,True,False,open,2015,True,9
+800000089044,320700861122,South Bronx Classical Charter School IV,Board of Regents,New York City Community School District # 7,2017-08-16,2027-06-30,True,False,open,2017,True,7
+800000086907,320700861100,South Bronx Community Charter High School,Board of Regents,New York City Community School District # 7,2016-09-06,2029-06-30,True,False,open,2016,True,7
+800000058885,320700860889,South Bronx CS for International Cultures and the Arts,NYC DOE,New York City Community School District # 7,2005-09-01,2027-06-30,True,False,open,2005,True,7
+800000082489,320800861068,South Bronx Early College Academy Charter School,Board of Regents,New York City Community School District # 8,2015-08-31,2027-06-30,True,False,open,2015,True,8
+800000061088,310500860928,St. HOPE Leadership Academy Charter School,NYC DOE,New York City Community School District # 5,2008-08-13,2026-06-30,True,False,open,2008,True,5
+800000090726,353100861159,Staten Island Hebrew Public Charter School,Board of Regents,New York City Community School District #31,2022-09-01,2027-06-30,True,False,open,2022,True,31
+800000084245,320700861080,Storefront Academy Charter School,SUNY,New York City Community School District # 7,2015-09-01,2028-07-31,True,False,open,2015,True,7
+800000090802,310400861171,Storefront Academy Harlem Charter School,SUNY,New York City Community School District # 4,2019-08-01,2027-07-31,True,False,open,2019,True,4
+800000070173,331400861007,Success Academy Charter School – Bed Stuy 1,SUNY,New York City Community School District #14,2011-08-09,2027-07-31,True,False,open,2011,True,14
+800000071157,331400861022,Success Academy Charter School – Bed Stuy 2,SUNY,New York City Community School District #14,2012-08-27,2027-07-31,True,False,open,2012,True,14
+800000084534,331600861095,Success Academy Charter School - Bed-Stuy 3,SUNY,New York City Community School District #16,2016-09-01,2027-07-31,True,False,open,2016,True,16
+800000082605,332100861075,Success Academy Charter School – Bensonhurst,SUNY,New York City Community School District #21,2014-09-01,2027-07-31,True,False,open,2014,True,21
+800000082606,332200861076,Success Academy Charter School – Bergen Beach,SUNY,New York City Community School District #22,2014-09-01,2027-07-31,True,False,open,2014,True,22
+800000068332,320700860981,Success Academy Charter School – Bronx 1,SUNY,New York City Community School District # 7,2010-08-01,2027-07-31,True,False,open,2010,True,7
+800000068333,320900860980,Success Academy Charter School – Bronx 2,SUNY,New York City Community School District # 9,2010-08-01,2027-07-31,True,False,open,2010,True,9
+800000075838,320800861044,Success Academy Charter School – Bronx 3,SUNY,New York City Community School District # 8,2013-08-26,2027-07-31,True,False,open,2013,True,8
+800000082604,320800861074,Success Academy Charter School – Bronx 4,SUNY,New York City Community School District # 8,2014-09-01,2027-07-31,True,False,open,2014,True,8
+800000084528,320700861089,Success Academy Charter School - Bronx 5 Lower,SUNY,New York City Community School District # 7,2022-09-01,2027-07-31,True,False,open,2022,True,7
+800000084536,320700861097,Success Academy Charter School - Bronx 5 Upper,SUNY,New York City Community School District # 7,2022-09-01,2027-07-31,True,False,open,2022,True,7
+800000084535,333200861096,Success Academy Charter School - Bushwick,SUNY,New York City Community School District #32,2016-09-01,2027-07-31,True,False,open,2016,True,32
+800000071158,331500861023,Success Academy Charter School – Cobble Hill,SUNY,New York City Community School District #15,2012-08-27,2027-07-31,True,False,open,2012,True,15
+800000075835,331700861041,Success Academy Charter School – Crown Heights,SUNY,New York City Community School District #17,2013-08-26,2027-07-31,True,False,open,2013,True,17
+800000084529,342700861090,Success Academy Charter School - Far Rockaway,SUNY,New York City Community School District #27,2016-09-01,2027-07-31,True,False,open,2016,True,27
+800000084533,331700861094,Success Academy Charter School - Flatbush,SUNY,New York City Community School District #17,2016-09-01,2027-07-31,True,False,open,2016,True,17
+800000059316,310300860897,Success Academy Charter School – Harlem 1,SUNY,New York City Community School District # 3,2006-08-05,2027-07-31,True,False,open,2006,True,3
+800000061092,310500860921,Success Academy Charter School – Harlem 2,SUNY,New York City Community School District # 5,2008-08-25,2027-07-31,True,False,open,2008,True,5
+800000061084,310400860922,Success Academy Charter School – Harlem 3,SUNY,New York City Community School District # 4,2008-08-25,2027-07-31,True,False,open,2008,True,4
+800000061093,310300860923,Success Academy Charter School – Harlem 4,SUNY,New York City Community School District # 3,2008-08-25,2027-07-31,True,False,open,2008,True,3
+800000067671,310500860979,Success Academy Charter School – Harlem 5,SUNY,New York City Community School District # 5,2010-08-27,2027-07-31,True,False,open,2010,True,5
+800000075837,310200861043,Success Academy Charter School – Hell's Kitchen,SUNY,New York City Community School District # 2,2013-08-26,2027-07-31,True,False,open,2013,True,2
+800000084526,310200861087,Success Academy Charter School - Hudson Yards,SUNY,New York City Community School District # 2,2017-08-01,2027-07-31,True,False,open,2017,True,2
+800000084527,321000861088,Success Academy Charter School - Norwood,SUNY,New York City Community School District #10,2017-08-01,2027-07-31,True,False,open,2017,True,10
+800000084537,320800861098,Success Academy Charter School - NYC 12,SUNY,New York City Community School District # 8,2024-09-01,2027-07-31,True,False,open,2024,True,8
+800000084539,342700861100,Success Academy Charter School - NYC 14,SUNY,New York City Community School District #27,2024-09-01,2027-07-31,True,False,open,2024,True,27
+800000084530,321100861091,Success Academy Charter School - NYC 5,SUNY,New York City Community School District #11,2024-09-01,2027-07-31,True,False,open,2024,True,11
+800000084531,321100861092,Success Academy Charter School - NYC 6,SUNY,New York City Community School District #11,2024-09-01,2027-07-31,True,False,open,2024,True,11
+800000084532,321000861093,Success Academy Charter School - NYC 7,SUNY,New York City Community School District #10,2024-09-01,2027-07-31,True,False,open,2024,True,10
+800000075834,331700861040,Success Academy Charter School – Prospect Heights,SUNY,New York City Community School District #17,2013-08-26,2027-07-31,True,False,open,2013,True,17
+800000082607,342900861077,Success Academy Charter School – Rosedale,SUNY,New York City Community School District #29,2014-09-01,2027-07-31,True,False,open,2014,True,29
+800000075833,332200861039,Success Academy Charter School – Sheepshead Bay,SUNY,New York City Community School District #22,2013-08-26,2027-07-31,True,False,open,2013,True,22
+800000084538,342700861099,Success Academy Charter School - South Jamaica,SUNY,New York City Community School District #27,2016-09-01,2027-07-31,True,False,open,2016,True,27
+800000082608,342900861078,Success Academy Charter School – Springfield Gardens,SUNY,New York City Community School District #29,2014-09-01,2027-07-31,True,False,open,2014,True,29
+800000075836,310200861042,Success Academy Charter School – Union Square,SUNY,New York City Community School District # 2,2013-08-26,2027-07-31,True,False,open,2013,True,2
+800000070184,310300861008,Success Academy Charter School – Upper West,SUNY,New York City Community School District # 3,2011-08-09,2027-07-31,True,False,open,2011,True,3
+800000082603,310600861073,Success Academy Charter School – Washington Heights,SUNY,New York City Community School District # 6,2014-09-01,2027-07-31,True,False,open,2014,True,6
+800000071160,331400861024,Success Academy Charter School – Williamsburg,SUNY,New York City Community School District #14,2012-08-27,2027-07-31,True,False,open,2012,True,14
+800000064232,331500860953,Summit Academy Charter School,NYC DOE,New York City Community School District #15,2009-09-01,2026-06-30,True,False,open,2009,True,15
+800000061094,310600860929,The Equity Project Charter School,NYC DOE,New York City Community School District # 6,2009-09-08,2028-06-30,True,False,open,2009,True,6
+800000061081,331600860918,Uncommon Bed-Stuy East Charter School NYC,SUNY,New York City Community School District #16,2008-08-18,2026-07-31,True,False,open,2008,True,16
+800000059311,331300860901,Uncommon Bed-Stuy West Charter School NYC,SUNY,New York City Community School District #13,2006-08-21,2026-07-31,True,False,open,2006,True,13
+800000063980,332300860941,Uncommon Brownsville North Charter School NYC,SUNY,New York City Community School District #23,2010-08-27,2026-07-31,True,False,open,2010,True,23
+800000063981,332300860942,Uncommon Brownsville South Charter School NYC,SUNY,New York City Community School District #23,2009-08-27,2026-07-31,True,False,open,2009,True,23
+800000063982,331800860943,Uncommon Canarsie Charter School NYC,SUNY,New York City Community School District #18,2013-08-28,2026-07-31,True,False,open,2013,True,18
+800000063977,332300860936,Uncommon Crown Heights Charter School NYC,SUNY,New York City Community School District #23,2010-08-07,2026-07-31,True,False,open,2010,True,23
+800000056787,331600860860,Uncommon Excellence Boys Charter School NYC,SUNY,New York City Community School District #16,2004-09-01,2026-07-31,True,False,open,2004,True,16
+800000064231,331600860938,Uncommon Excellence Girls Charter School NYC,SUNY,New York City Community School District #16,2009-09-09,2026-07-31,True,False,open,2009,True,16
+800000059786,331800860908,Uncommon Kings Collegiate Charter School NYC,SUNY,New York City Community School District #18,2007-08-07,2026-07-31,True,False,open,2007,True,18
+800000058838,331400860885,Uncommon Williamsburg Charter School NYC,SUNY,New York City Community School District #14,2005-09-01,2026-07-31,True,False,open,2005,True,14
+800000070185,321000860999,United Charter High School for Advanced Math and Science,SUNY,New York City Community School District #10,2011-09-01,2026-07-31,True,False,open,2011,True,10
+800000071080,320800861017,United Charter High School for Advanced Math and Science II,Board of Regents,New York City Community School District # 8,2012-08-13,2027-06-30,True,False,open,2012,True,8
+800000075843,332200861053,United Charter High School for Advanced Math and Science III,Board of Regents,New York City Community School District #22,2013-08-19,2028-06-30,True,False,open,2013,True,22
+800000075842,342700861054,United Charter High School for Advanced Math and Science IV,Board of Regents,New York City Community School District #27,2015-09-09,2030-06-30,True,False,open,2015,True,27
+800000070186,321000860704,United Charter High School for the Humanities,SUNY,New York City Community School District #10,2011-09-01,2026-07-31,True,False,open,2011,True,10
+800000071081,320700861018,United Charter High School for the Humanities II,Board of Regents,New York City Community School District # 7,2012-08-13,2028-06-30,True,False,open,2012,True,7
+800000075844,332700861052,United Charter High School for the Humanities IV,Board of Regents,New York City Community School District #27,2017-09-07,2027-06-30,True,False,open,2017,True,27
+800000075840,331300861056,Unity Preparatory Charter School of Brooklyn,Board of Regents,New York City Community School District #13,2013-08-28,2027-06-30,True,False,open,2013,True,13
+800000061083,320700860920,University Prep Charter High School,SUNY,New York City Community School District # 7,2008-08-08,2029-07-31,True,False,open,2008,True,7
+800000090804,320700861173,University Prep Charter Middle School,SUNY,New York City Community School District # 7,2019-08-01,2029-07-31,True,False,open,2019,True,7
+800000087933,320700861107,Urban Assembly Charter School for Computer Science,SUNY,New York City Community School District # 7,2018-08-21,2028-07-31,True,False,open,2018,True,7
+800000070188,332200861006,Urban Dove Team Charter School,Board of Regents,New York City Community School District #22,2012-08-27,2027-06-30,True,False,open,2012,True,22
+800000089930,320800861139,Urban Dove Team Charter School II,Board of Regents,New York City Community School District # 8,2018-08-01,2028-06-30,True,False,open,2018,True,8
+800000070533,343000861010,Urban Dove Team Charter School III,SUNY,New York City Community School District #30,2012-08-27,2027-07-31,True,False,open,2012,True,30
+800000070534,310400861007,Urban Dove Team Charter School IV,SUNY,New York City Community School District # 4,2012-08-27,2027-07-31,True,False,open,2012,True,4
+800000090262,342800861152,Valence College Preparatory Charter School,SUNY,New York City Community School District #28,2019-09-01,2029-07-31,True,False,open,2019,True,28
+800000061089,343000860932,VOICE Charter School of New York,NYC DOE,New York City Community School District #30,2008-08-01,2026-06-30,True,False,open,2008,True,30
+800000087936,310600861111,WHIN Music Community Charter School,Board of Regents,New York City Community School District # 6,2017-09-07,2027-06-30,True,False,open,2017,True,6
+800000090805,320900861174,Wildflower New York Charter School,SUNY,New York City Community School District # 9,2020-08-28,2030-07-31,True,False,open,2020,True,9
+800000057520,331400860865,Williamsburg Charter High School,Board of Regents,New York City Community School District #14,2004-08-23,2029-06-30,True,False,open,2004,True,14
+800000091169,320900861181,Zeta Charter School - Bronx Mount Eden,SUNY,New York City Community School District # 9,2020-08-01,2028-07-31,True,False,open,2020,True,9
+800000091170,321200861182,Zeta Charter School - Bronx Tremont Park,SUNY,New York City Community School District #12,2020-08-01,2028-07-31,True,False,open,2020,True,12
+800000089931,310600861140,Zeta Charter School - Inwood,SUNY,New York City Community School District # 6,2018-08-01,2028-07-31,True,False,open,2018,True,6
+800000089932,320700861141,Zeta Charter School - South Bronx,SUNY,New York City Community School District # 7,2018-08-01,2028-07-31,True,False,open,2018,True,7
+800000093531,342400861208,Zeta Charter Schools - Queens 2,SUNY,New York City Community School District #24,2025-09-01,2030-07-31,True,False,open,2025,True,24
+800000093530,342400861207,Zeta Charter Schools - Queens Elmhurst,SUNY,New York City Community School District #24,2025-09-01,2030-07-31,True,False,open,2025,True,24
+800000093533,342400861209,Zeta Charter Schools - Queens Jamaica,SUNY,New York City Community School District #24,2025-09-01,2030-07-31,True,False,open,2025,True,24
+800000084524,331600861085,Achievement First Charter School 11,SUNY,New York City Community School District #16,2026-09-01,2031-07-31,False,False,approved_not_open,2026,True,16
+800000090722,310600861157,American Dream Charter School II,Board of Regents,New York City Community School District # 6,2026-09-01,2031-07-31,False,False,approved_not_open,2026,True,6
+800000076140,331700861047,Explore Enrich Charter School,SUNY,New York City Community School District #17,2026-09-01,2031-07-31,False,False,approved_not_open,2026,True,17
+800000093169,332200861199,Kwenda Collegiate Girls Charter School,SUNY,New York City Community School District #22,2026-09-01,2031-07-31,False,False,approved_not_open,2026,True,22
+800000093525,342700861202,Lamad Arverne Academy Charter School,SUNY,New York City Community School District #27,2026-09-01,2031-07-31,False,False,approved_not_open,2026,True,27
+800000093526,321200861203,Next Generation Charter School,SUNY,New York City Community School District #12,2026-09-01,2031-07-31,False,False,approved_not_open,2026,True,12
+800000093527,320800861204,South Bronx Classical Charter School V,SUNY,New York City Community School District # 8,2026-09-01,2031-07-31,False,False,approved_not_open,2026,True,8
+800000089929,321100861138,South Bronx Classical Charter School VI,Board of Regents,New York City Community School District #11,2026-09-01,2031-07-31,False,False,approved_not_open,2026,True,11
+800000074916,331700861038,Success Academy Charter School - NYC 15,SUNY,New York City Community School District #17,2026-09-01,2031-07-31,False,False,approved_not_open,2026,True,17
+800000093528,321000861205,Success Academy Charter School - NYC 17,SUNY,New York City Community School District #10,2026-09-01,2031-07-31,False,False,approved_not_open,2026,True,10
+800000093529,321000861206,Success Academy Charter School - NYC 18,SUNY,New York City Community School District #10,2026-09-01,2031-07-31,False,False,approved_not_open,2026,True,10
+800000088184,331300861119,Uncommon New York City Charter School #1,SUNY,New York City Community School District #13,2026-09-01,2031-07-31,False,False,approved_not_open,2026,True,13
+800000093534,331300861210,Urban Dove Team Charter School V,SUNY,New York City Community School District #13,2026-09-01,2031-07-31,False,False,approved_not_open,2026,True,13
+800000045185,331400860825,Beginning with Children Charter School,NYC DOE,New York City Community School District #14,2001-09-01,2017-06-30,False,True,closed,2001,True,14
+800000063772,331400860946,Believe Southside Charter High School,Board of Regents,New York City Community School District #14,2009-09-02,2012-06-30,False,False,closed,2009,True,14
+800000069886,331300860991,Brooklyn City Preparatory Charter School,NYC DOE,New York City Community School District #13,,2014-06-30,False,False,closed,,True,13
+800000063978,331300860937,Brooklyn East Collegiate Charter School,SUNY,New York City Community School District #13,2010-08-01,2023-07-31,False,False,closed,2010,True,13
+800000070182,320700861005,Choice Charter School,Board of Regents,New York City Community School District # 7,2011-09-06,2025-06-30,False,False,closed,2011,True,7
+800000074934,331700861037,Citizens of the World Charter School New York - Crown Heights,SUNY,New York City Community School District #17,2013-09-09,2018-06-30,False,False,closed,2013,True,17
+800000074933,331400861036,Citizens of the World Charter School New York - Williamsburg,SUNY,New York City Community School District #14,2013-09-09,2018-06-30,False,False,closed,2013,True,14
+800000059314,332300860895,East New York Preparatory Charter School,NYC DOE,New York City Community School District #23,2006-09-01,2010-06-30,False,False,closed,2006,True,23
+800000061095,331400860930,Ethical Community Charter School (The),NYC DOE,New York City Community School District #14,2009-08-09,2015-06-30,False,False,closed,2009,True,14
+800000071162,331700861027,Explore Exceed Charter School,SUNY,New York City Community School District #17,2012-09-01,2024-06-30,False,False,closed,2012,True,17
+800000063973,331700860951,Fahari Academy Charter School,NYC DOE,New York City Community School District #17,2009-08-24,2016-06-30,False,False,closed,2009,True,17
+,,Family Academy Charter School of New York,SUNY,New York City Community School District # 1,,2007-06-30,False,False,closed,,True,1
+800000074676,310300861034,Harlem Hebrew Language Academy Charter School,Board of Regents,New York City Community School District # 3,2013-08-26,2023-06-30,False,False,closed,2013,True,3
+800000070177,320700860703,Heketi Community Charter School,SUNY,New York City Community School District # 7,2012-09-04,2020-06-30,False,False,closed,2012,True,7
+800000070178,310100860996,Innovate Manhattan Charter School,SUNY,New York City Community School District # 1,2011-09-01,2015-06-30,False,False,closed,2011,True,1
+800000043258,342400860001,International CHS at LaGuardia Community College,NYC DOE,New York City Community School District #24,2000-09-01,2001-06-30,False,True,closed,2000,True,24
+800000070179,331900860997,Invictus Preparatory Charter School,SUNY,New York City Community School District #19,2011-09-01,2018-06-30,False,False,closed,2011,True,19
+800000034178,310500860003,John A. Reisenbach Charter School,SUNY,New York City Community School District #5,,2004-06-30,False,False,closed,,True,5
+800000089570,332300861127,Key Collegiate Charter School,Board of Regents,New York City Community School District #23,2018-07-01,2022-06-30,False,False,closed,2018,True,23
+800000067231,321000860970,Kingsbridge Innovative Design Charter School,Board of Regents,New York City Community School District #10,2010-09-01,2011-06-30,False,False,closed,2010,True,10
+800000067016,331700860967,Lefferts Gardens Charter School,NYC DOE,New York City Community School District #17,2010-09-07,2016-06-30,False,False,closed,2010,True,17
+800000043259,342400860002,Middle College Charter High School,NYC DOE,New York City Community School District #24,2000-09-01,2001-06-30,False,True,closed,2000,True,24
+800000067672,331800860983,New Hope Academy Charter School,SUNY,New York City Community School District #18,2010-09-07,2018-06-30,False,False,closed,2010,True,18
+800000075845,332200861051,New Visions Charter High School for the Humanities III,Board of Regents,New York City Community School District #22,2013-08-19,2022-06-30,False,False,closed,2013,True,22
+800000047168,310100860015,Reach Charter School,NYC DOE,New York City Community School District # 1,2000-09-01,2002-06-30,False,True,closed,2000,True,1
+800000046564,320700860842,Read + Net Bronx CS at Metropolitan College of New York,Board of Regents,New York City Community School District # 7,2001-09-01,2006-06-30,False,False,closed,2001,True,7
+800000059327,310100860905,Ross Global Academy Charter School,NYC DOE,New York City Community School District # 1,2006-09-01,2011-06-30,False,False,closed,2006,True,1
+800000067012,353100860964,Staten Island Community Charter School,NYC DOE,New York City Community School District #31,2010-09-07,2016-06-30,False,False,closed,2010,True,31
+800000071165,321000861032,Tech International Charter School,SUNY,New York City Community School District #10,2012-08-27,2017-06-30,False,False,closed,2012,True,10
+800000059141,331900860891,UFT Charter School,SUNY,New York City Community School District #19,2005-09-01,2020-06-30,False,False,closed,2005,True,19
